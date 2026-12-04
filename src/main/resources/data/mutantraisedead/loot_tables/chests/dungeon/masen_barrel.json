@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/provisiones/common",
+          "weight": 116
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/provisiones/uncommon",
+          "weight": 56
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/provisiones/rare",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/provisiones/epic",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/provisiones/legendary",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

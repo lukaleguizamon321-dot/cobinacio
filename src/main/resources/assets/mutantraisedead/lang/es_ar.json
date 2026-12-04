@@ -162,5 +162,11 @@
   "tooltip.mutantraisedead.dicriti_pick.1": "Dicriti: clic derecho para lanzarlo. Vuelve solo a tu inventario.",
   "tooltip.mutantraisedead.dicriti_pick.2": "Mina al instante el bloque que toca; lo muy duro (como la obsidiana) necesita varios lanzamientos.",
   "tooltip.mutantraisedead.dicriti_pick.3": "Trae hacia vos a la criatura que golpea.",
-  "entity.mutantraisedead.thrown_dicriti_pick": "Pico de dicriti lanzado"
+  "entity.mutantraisedead.thrown_dicriti_pick": "Pico de dicriti lanzado",
+  "block.mutantraisedead.dungeon_gate": "Reja de la Arena",
+  "item.mutantraisedead.dungeon_key": "Llave de la Arena",
+  "item.mutantraisedead.dungeon_key.tip": "Abre la reja de la arena del jefe. Está escondida en un cofre o barril de la dungeon.",
+  "message.mutantraisedead.gate_locked": "La reja está cerrada. Buscá la llave en algún cofre o barril de la dungeon.",
+  "message.mutantraisedead.arena_locked": "La arena es indestructible mientras el jefe siga vivo.",
+  "message.mutantraisedead.arena_unlocked": "El jefe cayó: las paredes de la arena ya se pueden romper."
 }

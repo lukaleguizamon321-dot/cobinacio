@@ -2,26 +2,13 @@
   "feature": "mutantraisedead:crab_lair",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 30
-    },
-    {
-      "type": "minecraft:in_square"
-    },
-    {
-      "type": "minecraft:height_range",
-      "height": {
-        "type": "minecraft:uniform",
-        "min_inclusive": {
-          "absolute": -50
-        },
-        "max_inclusive": {
-          "absolute": 30
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:not",
+        "predicate": {
+          "type": "minecraft:true"
         }
       }
-    },
-    {
-      "type": "minecraft:biome"
     }
   ]
 }

@@ -162,5 +162,11 @@
   "tooltip.mutantraisedead.dicriti_pick.1": "Dicriti: clic derecho para lanzarlo. Vuelve solo a tu inventario.",
   "tooltip.mutantraisedead.dicriti_pick.2": "Mina al instante el bloque que toca; lo muy duro (como la obsidiana) necesita varios lanzamientos.",
   "tooltip.mutantraisedead.dicriti_pick.3": "Trae hacia vos a la criatura que golpea.",
-  "entity.mutantraisedead.thrown_dicriti_pick": "Pico de dicriti lanzado"
+  "entity.mutantraisedead.thrown_dicriti_pick": "Pico de dicriti lanzado",
+  "block.mutantraisedead.dungeon_gate": "Arena Gate",
+  "item.mutantraisedead.dungeon_key": "Arena Key",
+  "item.mutantraisedead.dungeon_key.tip": "Opens the gate of the boss arena. Hidden in a chest or barrel somewhere in the dungeon.",
+  "message.mutantraisedead.gate_locked": "The gate is locked. Look for the key in a chest or barrel of the dungeon.",
+  "message.mutantraisedead.arena_locked": "The arena is indestructible while the boss is alive.",
+  "message.mutantraisedead.arena_unlocked": "The boss has fallen: the arena walls can be broken now."
 }

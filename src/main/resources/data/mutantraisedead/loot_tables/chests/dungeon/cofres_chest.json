@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/common",
+          "weight": 116
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/uncommon",
+          "weight": 56
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/rare",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/epic",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/legendary",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -169,6 +169,8 @@ public final class ModRegistry {
                                 new ItemStack(net.minecraft.world.item.Items.DIAMOND_PICKAXE)));
                         output.accept(com.mutantraisedead.dicriti.DicritiPick.withAbility(
                                 new ItemStack(net.minecraft.world.item.Items.NETHERITE_PICKAXE)));
+                        output.accept(com.mutantraisedead.dungeon.ModDungeon.DUNGEON_KEY.get());
+                        output.accept(com.mutantraisedead.dungeon.ModDungeon.GATE_ITEM.get());
                     })
                     .build());
 

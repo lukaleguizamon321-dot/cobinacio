@@ -1,4 +1,4 @@
-# Cobinatio v1.22.0 (Forge 1.20.1)
+# Cobinatio v1.23.0 (Forge 1.20.1)
 
 Combina hechizos de Iron's Spells 'n Spellbooks con mobs de otros mods.
 
@@ -460,3 +460,61 @@ Tercera y última entrega de tu PowerPoint.
 El dicriti por ahora solo sirve para esto; después le agregamos más funciones, como dijiste.
 
 Archivos nuevos: la carpeta `dicriti/` (8 archivos de código), 3 texturas, 4 modelos, el estado del bloque, la tabla de botín de la mena, 3 recetas (2 de alto horno y la del pico), la generación en el mundo (3 archivos) y 2 etiquetas de bloques. Cambiados: `MutantRaiseDead.java`, `ModRegistry.java`, `Config.java`, los 3 idiomas, `LEEME.md` y `gradle.properties`.
+
+## v1.23.0 - La dungeon del jefe de carbón (con tus módulos)
+
+Hice la estructura del jefe de carbón con **tus pasillos y tus salas, copiados bloque por bloque** desde el mundo que me mandaste (no cambié nada de lo que construiste: ni los bloques, ni los cartelitos, ni los marcos). Reemplaza a la guarida de piedra vieja: **la guarida vieja ya no sale sola en el mundo** (el comando `/cobinatio guarida` la sigue construyendo, y las guaridas de cobre y amatista no cambian).
+
+**Cómo está armada.**
+- **Dos pisos** unidos por **una sola escalera**. En el medio queda la **arena del jefe** (un cuadrado de 35 x 35 bloques) y alrededor, arriba y abajo, los pasillos y las salas. Cada vez que se genera una, el armado es distinto (las piezas se acomodan al azar), pero siempre encajan puerta con puerta.
+- **Ninguna sala toca a otra sala ni a la arena**: a las salas y a la arena se llega **siempre por un pasillo**, así nadie se puede quedar encerrado.
+- Las puertas que no dan a ningún lado se **tapan con pared** (si no, se abrirían a la roca).
+- **Cómo se entra:** hay una **escalera caracol** que sube desde un pasillo sin salida del piso de arriba hasta la superficie. (La agregué yo para que se pueda entrar; la escalera entre los dos pisos es la tuya.)
+- Si se genera bajo el agua o en el mar, no sale ahí. La dungeon queda enterrada: por lo menos 26 bloques abajo del punto más bajo de la superficie de la zona.
+
+**Las piezas** (todas copiadas de tus módulos): pasillo recto, en T, en cruz, esquina, variante 2, esquina cerrada, fin de pasillo, la escalera de dos pisos y la arena. Salas: **Masen** (hasta 2), **zona de medido** (1), **jaulas** (hasta 2), **forja de Hielo y Fuego** (como máximo 1; a veces no sale, y está **rota** como la hiciste), **forja de Tinkers** (hasta 3), **zona de cofres** (hasta 2), **zona de hornos** (hasta 2) y **almacén de carbón** (hasta 2).
+
+**Sistema de rareza (para que no sea una lluvia de premios).** Cada vez que un cofre o barril "tira" un premio, primero se sortea qué tan raro es:
+
+| Rareza | Chance por tirada |
+|---|---|
+| Común | 58 % |
+| Poco común | 28 % |
+| Raro | 10 % |
+| Épico | 3,5 % |
+| Legendario | 0,5 % |
+
+Cada cofre tira entre 1 y 5 veces según la sala, así que un **legendario** (por ejemplo una manzana de oro encantada, un tótem, netherita) es muy raro de ver: en promedio uno cada 200 tiradas. Lo común es hueso, hierro, hilo, carbón, comida, y lo poco común y raro va subiendo (lingotes, esmeraldas, herramientas de hierro, algún pergamino).
+- **Masen** (cofres): armas, herramientas, escudos, ballestas y armadura; de madera/cuero hasta diamante en lo legendario. **Barriles** de Masen: huesos, hierro, oro, rara vez esmeralda.
+- **Maniquí del medio de Masen:** lleva **armadura encantada** (pieza por pieza, cada una con su propia rareza, así que casi siempre es floja y rara vez es buenísima). Los **marcos de la pared** traen herramientas gastadas.
+- **Jaulas** (barriles): carbón, hueso, pólvora, y raro: bloque de carbón, hierro, amatista, lapislázuli.
+- **Zona de cofres** (Tinkers): moldes y partes de herramientas de Tinkers según rareza (arena y arena roja, moldes dorados, y los más raros: partes ya hechas y lingotes de manyullyn, hepatizon o reina slime).
+- **Zona de hornos:** carbón, minerales en bruto, polvo de blaze, y raro: oro, bloque de carbón.
+- **Forja de Hielo y Fuego:** hueso de wither, plata, manuscritos; rara vez hueso de dragón y escamas; muy rara vez sangre y corazón de dragón de fuego.
+- **Pasillos variante 2** (barriles): lo básico de aventura y, raro, pergaminos y esencias de Iron's Spells.
+- Los premios de **Iron's Spells, Tinkers e Ice and Fire** aparecen solo si esos mods están instalados (si no, esos premios se ignoran y no rompen nada).
+
+**Bichos.**
+- **Spawners de zombi y esqueleto:** salen con armadura de **cuero, oro, malla, hierro o diamante** (el cuero es lo más común y el diamante lo más raro) y espada de hierro o diamante (los esqueletos con arco).
+- **Spawners de blaze** en las forjas y la zona de hornos.
+- **Spawners del cangrejo de carbón** en las jaulas y el almacén.
+
+**El jefe, la reja y la llave.**
+- La **zona de la arena es indestructible mientras el jefe esté vivo** (paredes, piso y techo; también contra explosiones). En creativo sí se puede romper. Cuando el jefe cae te avisa y se puede romper todo.
+- La entrada de la arena (al fondo del piso de abajo) está tapada con una **reja** que **no se rompe**. Se abre con la **Llave de la Arena**: clic derecho a la reja con la llave en la mano (la reja se va entera y la llave se gasta).
+- La llave está en **un solo cofre o barril de toda la dungeon**, elegido al azar cuando se genera. (Si se pierde, en creativo se saca de la pestaña o con `/give @s mutantraisedead:dungeon_key`.)
+- **La textura de la llave es provisoria**: cuando hagas el modelo, me lo mandás y lo cambio.
+
+**Cómo probarla.**
+- La dungeon aparece **solo en zonas del mundo que todavía no se exploraron** (en un mundo nuevo, o lejos de lo ya recorrido). Es rara: más o menos una cada 450 x 450 bloques.
+- Para ir directo: escribí `/locate structure mutantraisedead:coal_dungeon` (hace falta ser operador) y te dice las coordenadas.
+- Para probarla sin buscar: parate en un lugar abierto y escribí `/place structure mutantraisedead:coal_dungeon`. Te la construye alrededor (grande: 105 x 105 bloques; puede tardar unos segundos en aparecer toda).
+- Mirá la arena: en el centro está el **huevo del cangrejo de carbón** sobre el pedestal; al acercarte se despierta el jefe, como siempre.
+
+**Lo que probé acá:** armé 300 dungeons en la computadora con tus bloques reales y comprobé que desde la escalera de entrada se llega a todas las salas, que a la arena no se entra sin abrir la reja (y con la reja abierta sí), y que no queda ninguna puerta abierta a la roca. Lo que no puedo probar desde acá es el juego en sí: eso lo mirás vos.
+
+**Config:** no agregué opciones nuevas. Si querés que salga más o menos seguido, se cambia un número (`spacing` en `data/mutantraisedead/worldgen/structure_set/coal_dungeon.json`, que hoy es 28 chunks).
+
+**Archivos:** son 107 (por eso van en **2 zips**: parte 1 con el código, las plantillas de tus módulos y la generación; parte 2 con las tablas de botín). Código nuevo: carpeta `dungeon/` (10 archivos). Cambiados: `MutantRaiseDead.java`, `ModRegistry.java`, los 3 idiomas, `gradle.properties` y este `LEEME.md`.
+
+**Todavía falta** (para las próximas versiones, como hablamos): el **cuerpo nuevo del jefe de carbón**, el modelo de la llave, y las dungeons de los otros jefes.

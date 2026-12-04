@@ -30,6 +30,7 @@ public class MutantRaiseDead {
         ModItems.register(modBus);
         com.mutantraisedead.goggles.ModGoggles.register(modBus);
         com.mutantraisedead.dicriti.ModDicriti.register(modBus);
+        com.mutantraisedead.dungeon.ModDungeon.register(modBus);
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 }

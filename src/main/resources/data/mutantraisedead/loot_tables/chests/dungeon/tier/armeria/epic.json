@@ -229,13 +229,7 @@
         {
           "type": "minecraft:loot_table",
           "name": "mutantraisedead:chests/dungeon/tier/armeria/epic_irons_spellbooks",
-          "weight": 2,
-          "conditions": [
-            {
-              "condition": "forge:mod_loaded",
-              "modid": "irons_spellbooks"
-            }
-          ]
+          "weight": 2
         }
       ]
     }

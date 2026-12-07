@@ -52,13 +52,7 @@
         {
           "type": "minecraft:loot_table",
           "name": "mutantraisedead:chests/dungeon/tier/forja_if/common_iceandfire",
-          "weight": 6,
-          "conditions": [
-            {
-              "condition": "forge:mod_loaded",
-              "modid": "iceandfire"
-            }
-          ]
+          "weight": 6
         }
       ]
     }

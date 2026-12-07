@@ -55,7 +55,7 @@ final class DungeonSpots {
         SEALS.put("moldeo", new String[] {"minecraft:deepslate_bricks"});
         DOORS.put("sinsalida", new int[][] {{2, 1, 5, 2, 7}});
         SEALS.put("sinsalida", new String[] {"minecraft:deepslate_bricks"});
-        DOORS.put("stairs", new int[][] {{3, 1, 5, 2, 7}, {1, 1, 5, 9, 14}});
+        DOORS.put("stairs", new int[][] {{3, 1, 5, 2, 7}, {1, 1, 5, 12, 17}});
         SEALS.put("stairs", new String[] {"minecraft:deepslate_bricks", "minecraft:deepslate_bricks"});
         DOORS.put("straight", new int[][] {{3, 1, 5, 2, 7}, {1, 1, 5, 2, 7}});
         SEALS.put("straight", new String[] {"minecraft:deepslate_bricks", "minecraft:deepslate_bricks"});

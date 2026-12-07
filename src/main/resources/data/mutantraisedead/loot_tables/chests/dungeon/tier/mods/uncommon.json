@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/pasillo/uncommon_irons_spellbooks",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/uncommon_tconstruct",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/forja_if/uncommon_iceandfire",
+          "weight": 3
+        }
+      ]
+    }
+  ]
+}

@@ -127,13 +127,7 @@
         {
           "type": "minecraft:loot_table",
           "name": "mutantraisedead:chests/dungeon/tier/pasillo/common_irons_spellbooks",
-          "weight": 3,
-          "conditions": [
-            {
-              "condition": "forge:mod_loaded",
-              "modid": "irons_spellbooks"
-            }
-          ]
+          "weight": 3
         }
       ]
     }

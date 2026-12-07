@@ -22,13 +22,7 @@
         {
           "type": "minecraft:loot_table",
           "name": "mutantraisedead:chests/dungeon/tier/tinkers/legendary_tconstruct",
-          "weight": 8,
-          "conditions": [
-            {
-              "condition": "forge:mod_loaded",
-              "modid": "tconstruct"
-            }
-          ]
+          "weight": 8
         }
       ]
     }

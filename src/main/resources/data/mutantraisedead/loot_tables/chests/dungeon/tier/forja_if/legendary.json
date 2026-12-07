@@ -22,13 +22,7 @@
         {
           "type": "minecraft:loot_table",
           "name": "mutantraisedead:chests/dungeon/tier/forja_if/legendary_iceandfire",
-          "weight": 8,
-          "conditions": [
-            {
-              "condition": "forge:mod_loaded",
-              "modid": "iceandfire"
-            }
-          ]
+          "weight": 8
         }
       ]
     }

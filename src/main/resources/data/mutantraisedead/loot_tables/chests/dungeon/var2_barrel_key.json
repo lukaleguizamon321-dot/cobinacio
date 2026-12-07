@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 3
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/pasillo/common",
+          "weight": 116
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/pasillo/uncommon",
+          "weight": 56
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/pasillo/rare",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/pasillo/epic",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/pasillo/legendary",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mutantraisedead:dungeon_key"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.75
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/mods/common",
+          "weight": 116
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/mods/uncommon",
+          "weight": 56
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/mods/rare",
+          "weight": 20
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/mods/epic",
+          "weight": 7
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/mods/legendary",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

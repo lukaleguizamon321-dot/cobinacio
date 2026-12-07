@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/tinkers/legendary_tconstruct",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "name": "mutantraisedead:chests/dungeon/tier/forja_if/legendary_iceandfire",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-# Cobinatio v1.23.0 (Forge 1.20.1)
+# Cobinatio v1.23.1 (Forge 1.20.1)
 
 Combina hechizos de Iron's Spells 'n Spellbooks con mobs de otros mods.
 
@@ -461,6 +461,18 @@ El dicriti por ahora solo sirve para esto; después le agregamos más funciones,
 
 Archivos nuevos: la carpeta `dicriti/` (8 archivos de código), 3 texturas, 4 modelos, el estado del bloque, la tabla de botín de la mena, 3 recetas (2 de alto horno y la del pico), la generación en el mundo (3 archivos) y 2 etiquetas de bloques. Cambiados: `MutantRaiseDead.java`, `ModRegistry.java`, `Config.java`, los 3 idiomas, `LEEME.md` y `gradle.properties`.
 
+## v1.23.1 - Dungeon: pisos separados, escalera más larga y botín arreglado
+
+Arreglos de la dungeon del jefe de carbón (v1.23.0). **Solo cambia en dungeons nuevas**: las que ya se generaron en tu mundo quedan como estaban (para ver los cambios, probá en una zona que no exploraste, o con `/place structure mutantraisedead:coal_dungeon`).
+
+- **El techo del piso de abajo ya no choca con el piso de arriba.** El segundo piso ahora queda **10 bloques más arriba** (antes 7), que es justo la altura de las piezas. Para eso **alargué la escalera**: tiene **3 escalones más** (ahora mide 16 x 19 x 7 en vez de 13 x 16 x 7). Es **tu escalera con el mismo diseño** (paredes, escalones, arco y detalles); la agrandé estirándola por el medio, sin inventar nada nuevo. La arena del jefe no cambió. Como la dungeon ahora es más alta, queda **un poco más enterrada** (29 bloques abajo del punto más bajo de la superficie, antes 26).
+- **La forja de Hielo y Fuego ahora sale siempre** (una por dungeon). Antes era "como máximo 1" y a veces no aparecía; ahora el armado exige que esté (como las demás salas). En mis pruebas con 300 dungeons armadas, las 300 la tienen, ninguna se pisa con otra pieza, no hay huecos abiertos a la roca y desde la entrada se llega a todas las salas y a la arena (con la reja abierta).
+- **Cofres sin botín: era un error mío, ya está arreglado.** 16 de mis tablas de botín usaban una condición (`forge:mod_loaded`) que Minecraft 1.20.1 no acepta en tablas de botín: esas tablas no cargaban y los cofres que les tocaban salían **vacíos** (sobre todo los de la forja de Hielo y Fuego, los de la zona de cofres de Tinkers y los barriles de los pasillos). Saqué esa condición de todas.
+- **Más botín de los mods.** Además de lo que ya tenían la zona de cofres (Tinkers), la forja de Hielo y Fuego (Ice and Fire) y los pasillos (Iron's Spells), ahora **Masen, jaulas, hornos y pasillos** tienen una tirada extra (75 % de las veces) con premios de **Iron's Spells** (pergaminos, runas, esencia arcana), **Tinkers** (moldes, partes, lingotes) o **Ice and Fire** (hueso de dragón, escamas, plata, manuscritos), con el mismo sistema de rareza. En mis simulaciones, cada cofre trae algo de cada mod en más o menos 1 de cada 4 aperturas, y **ninguno sale vacío**.
+- Hornos y tolvas de las salas no son cofres: siguen vacíos (no tienen botín propio).
+
+Archivos cambiados: `DungeonPlan.java`, `DungeonStructure.java`, `DungeonSpots.java`, la plantilla `stairs.nbt`, las tablas de botín de `loot_tables/chests/dungeon` (carpeta nueva `tier/mods`), `LEEME.md` y `gradle.properties`.
+
 ## v1.23.0 - La dungeon del jefe de carbón (con tus módulos)
 
 Hice la estructura del jefe de carbón con **tus pasillos y tus salas, copiados bloque por bloque** desde el mundo que me mandaste (no cambié nada de lo que construiste: ni los bloques, ni los cartelitos, ni los marcos). Reemplaza a la guarida de piedra vieja: **la guarida vieja ya no sale sola en el mundo** (el comando `/cobinatio guarida` la sigue construyendo, y las guaridas de cobre y amatista no cambian).
@@ -470,9 +482,9 @@ Hice la estructura del jefe de carbón con **tus pasillos y tus salas, copiados 
 - **Ninguna sala toca a otra sala ni a la arena**: a las salas y a la arena se llega **siempre por un pasillo**, así nadie se puede quedar encerrado.
 - Las puertas que no dan a ningún lado se **tapan con pared** (si no, se abrirían a la roca).
 - **Cómo se entra:** hay una **escalera caracol** que sube desde un pasillo sin salida del piso de arriba hasta la superficie. (La agregué yo para que se pueda entrar; la escalera entre los dos pisos es la tuya.)
-- Si se genera bajo el agua o en el mar, no sale ahí. La dungeon queda enterrada: por lo menos 26 bloques abajo del punto más bajo de la superficie de la zona.
+- Si se genera bajo el agua o en el mar, no sale ahí. La dungeon queda enterrada: por lo menos 29 bloques abajo del punto más bajo de la superficie de la zona.
 
-**Las piezas** (todas copiadas de tus módulos): pasillo recto, en T, en cruz, esquina, variante 2, esquina cerrada, fin de pasillo, la escalera de dos pisos y la arena. Salas: **Masen** (hasta 2), **zona de medido** (1), **jaulas** (hasta 2), **forja de Hielo y Fuego** (como máximo 1; a veces no sale, y está **rota** como la hiciste), **forja de Tinkers** (hasta 3), **zona de cofres** (hasta 2), **zona de hornos** (hasta 2) y **almacén de carbón** (hasta 2).
+**Las piezas** (todas copiadas de tus módulos): pasillo recto, en T, en cruz, esquina, variante 2, esquina cerrada, fin de pasillo, la escalera de dos pisos y la arena. Salas: **Masen** (hasta 2), **zona de medido** (1), **jaulas** (hasta 2), **forja de Hielo y Fuego** (una por dungeon; está **rota** como la hiciste), **forja de Tinkers** (hasta 3), **zona de cofres** (hasta 2), **zona de hornos** (hasta 2) y **almacén de carbón** (hasta 2).
 
 **Sistema de rareza (para que no sea una lluvia de premios).** Cada vez que un cofre o barril "tira" un premio, primero se sortea qué tan raro es:
 

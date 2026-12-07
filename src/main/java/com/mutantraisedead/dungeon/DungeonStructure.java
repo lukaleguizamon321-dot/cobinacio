@@ -30,7 +30,7 @@ public class DungeonStructure extends Structure {
     /** El centro de la arena dentro de su plantilla (35 x 35). */
     private static final int ARENA_CENTER = 17;
     /** Cuanto queda enterrada la parte de arriba de la dungeon, como minimo, bajo el punto mas bajo de la superficie. */
-    private static final int BURY = 26;
+    private static final int BURY = 29;
 
     public DungeonStructure(Structure.StructureSettings settings) {
         super(settings);

@@ -92,8 +92,8 @@ public final class DungeonPlan {
 
     public static final int[] DX = {0, 1, 0, -1};
     public static final int[] DZ = {-1, 0, 1, 0};
-    /** Cuanto sube el segundo piso. */
-    public static final int FLOOR_HEIGHT = 7;
+    /** Cuanto sube el segundo piso: es el alto de una pieza (10), asi el techo de abajo y el piso de arriba nunca se pisan. */
+    public static final int FLOOR_HEIGHT = 10;
     /** Hasta donde puede llegar la dungeon desde el centro de la arena. */
     public static final int LIMIT = 52;
 
@@ -108,7 +108,7 @@ public final class DungeonPlan {
 
     static {
         reg("arena", Kind.ARENA, 35, 18, 35, 99, new Port(0, 15, 19, 0));
-        reg("stairs", Kind.STAIRS, 13, 16, 7, 99, new Port(3, 1, 5, 0), new Port(1, 1, 5, 1));
+        reg("stairs", Kind.STAIRS, 16, 19, 7, 99, new Port(3, 1, 5, 0), new Port(1, 1, 5, 1));
         reg("cross", Kind.CORRIDOR, 11, 10, 11, 99, new Port(0, 3, 7, 0), new Port(2, 3, 7, 0), new Port(3, 3, 7, 0), new Port(1, 3, 7, 0));
         reg("tee", Kind.CORRIDOR, 11, 10, 9, 99, new Port(0, 3, 7, 0), new Port(3, 3, 7, 0), new Port(1, 3, 7, 0));
         reg("corner", Kind.CORRIDOR, 9, 10, 9, 99, new Port(0, 3, 7, 0), new Port(3, 3, 7, 0));
@@ -220,10 +220,10 @@ public final class DungeonPlan {
         if (!upperDead) {
             return null;
         }
-        // que aparezcan todas las salas por lo menos una vez (salvo la forja de Hielo y Fuego, que es opcional)
+        // que aparezcan todas las salas por lo menos una vez (incluida la forja de Hielo y Fuego)
         if (requireAll) {
             for (Module m : ALL) {
-                if (m.kind() == Kind.ROOM && !m.name().equals("forja_if") && count(m.name()) == 0) {
+                if (m.kind() == Kind.ROOM && count(m.name()) == 0) {
                     return null;
                 }
             }

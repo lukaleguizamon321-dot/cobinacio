@@ -1,4 +1,4 @@
-# Cobinatio v1.23.1 (Forge 1.20.1)
+# Cobinatio v1.24.0 (Forge 1.20.1)
 
 Combina hechizos de Iron's Spells 'n Spellbooks con mobs de otros mods.
 
@@ -460,6 +460,26 @@ Tercera y última entrega de tu PowerPoint.
 El dicriti por ahora solo sirve para esto; después le agregamos más funciones, como dijiste.
 
 Archivos nuevos: la carpeta `dicriti/` (8 archivos de código), 3 texturas, 4 modelos, el estado del bloque, la tabla de botín de la mena, 3 recetas (2 de alto horno y la del pico), la generación en el mundo (3 archivos) y 2 etiquetas de bloques. Cambiados: `MutantRaiseDead.java`, `ModRegistry.java`, `Config.java`, los 3 idiomas, `LEEME.md` y `gradle.properties`.
+
+## v1.24.0 - Jefe de carbón: modelo con articulaciones y animaciones nuevas
+
+El **Cangrejo Titán de Carbón** ahora usa tu **modelo nuevo dividido en partes** ("cambios del boss carbon"): cada pata tiene **muslo, antepierna y pie** y cada pinza tiene **brazo y mano**, y cada parte gira desde su articulación (el muslo arrastra a la antepierna y al pie, como en un cangrejo de verdad). La forma, la textura y el tamaño (6 bloques de alto) son los de siempre.
+
+**Animaciones** (las armé mirando el video de Roblox y cómo se mueven los cangrejos, sin copiar el salto gigante ni el ácido):
+- **Caminar de cangrejo:** las patas se mueven de a pares en diagonal, levantando y bajando cada pata, y las pinzas quedan al frente balanceándose apenas.
+- **Aparición:** sale del suelo con las patas abiertas, se incorpora, **levanta la pinza izquierda bien alto** (la derecha queda baja), **ruge temblando** y pega unos pisotones.
+- **Bolas de fuego:** pinzas en alto aleteando, cuerpo un poco agachado.
+- **Embestida:** al prepararse se agacha con las patas dobladas, abre las pinzas hacia arriba y afuera y tiembla; cuando embiste, corre con las **patas rápidas y las pinzas juntas** al frente.
+- **Llamarada:** abre las pinzas hacia los costados y **las va barriendo** de un lado al otro mientras tira fuego.
+- **Aturdido:** queda agachado, con las patas abiertas, las pinzas caídas y temblando.
+- **Golpeado:** cuando le pegás levanta las pinzas un momento, alerta.
+- **Muerte (dura 3 segundos en vez de 1):** levanta las pinzas y se tambalea, **pega un salto**, se da vuelta **panza arriba** mientras encoge las patas, cae, las pinzas se apoyan en el piso y las patas quedan temblando. El botín sale en el momento en que muere y la barra de vida queda vacía.
+
+**Lo que no hice:** no animé mandíbulas (el modelo no las tiene: las pinzas son placas) ni copié el **salto gigante** ni la **saliva ácida** del video.
+
+**Un detalle de tu modelo:** tenía un cubo suelto a la derecha del cuerpo (en x = 49, pegado al costado) que no pertenecía a ninguna parte; **no lo puse** en el juego. Si era a propósito, avisame.
+
+Cambiados: `CoalCrabBossModel.java` (ahora arma las partes en jerarquía), `CoalCrabBossEntity.java` (muerte de 3 segundos), `LEEME.md` y `gradle.properties`. Nuevos: `CoalBossRig.java` (arma el esqueleto), `CoalBossRigData.java` (la forma, sacada de tu modelo de Blockbench) y `CoalBossPose.java` (las poses de cada animación). Los jefes de cobre y amatista no cambian.
 
 ## v1.23.1 - Dungeon: pisos separados, escalera más larga y botín arreglado
 

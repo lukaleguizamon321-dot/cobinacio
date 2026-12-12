@@ -668,22 +668,6 @@ public class CoalCrabBossEntity extends PathfinderMob {
         this.bossEvent.setProgress(getHealth() / getMaxHealth());
     }
 
-    /**
-     * La muerte dura 3 segundos (lo que tarda la animacion del modelo: salta, se da vuelta panza arriba y cae)
-     * en vez de 1 segundo como los bichos comunes. El botin sale igual apenas muere.
-     */
-    @Override
-    protected void tickDeath() {
-        this.deathTime++;
-        if (this.deathTime == 1 && !level().isClientSide) {
-            this.bossEvent.setProgress(0.0F);
-        }
-        if (this.deathTime >= CoalBossPose.DEATH_TICKS && !level().isClientSide && !isRemoved()) {
-            level().broadcastEntityEvent(this, (byte) 60);
-            remove(Entity.RemovalReason.KILLED);
-        }
-    }
-
     /** Cliente: cuenta cuanto lleva la accion actual para animar el modelo. */
     @Override
     public void tick() {

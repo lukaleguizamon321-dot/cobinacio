@@ -1,4 +1,4 @@
-# Cobinatio v1.24.0 (Forge 1.20.1)
+# Cobinatio v1.24.1 (Forge 1.20.1)
 
 Combina hechizos de Iron's Spells 'n Spellbooks con mobs de otros mods.
 
@@ -461,7 +461,17 @@ El dicriti por ahora solo sirve para esto; después le agregamos más funciones,
 
 Archivos nuevos: la carpeta `dicriti/` (8 archivos de código), 3 texturas, 4 modelos, el estado del bloque, la tabla de botín de la mena, 3 recetas (2 de alto horno y la del pico), la generación en el mundo (3 archivos) y 2 etiquetas de bloques. Cambiados: `MutantRaiseDead.java`, `ModRegistry.java`, `Config.java`, los 3 idiomas, `LEEME.md` y `gradle.properties`.
 
-## v1.24.0 - Jefe de carbón: modelo con articulaciones y animaciones nuevas
+## v1.24.1 - Animaciones del jefe de carbón en pausa (el jefe vuelve a ser como en v1.23.1)
+
+El jefe de carbón **vuelve a verse y moverse como en la v1.23.1** (modelo de una pieza por pata y por pinza, sin las animaciones nuevas, y con la muerte normal de 1 segundo). Lo pausé porque el juego empezó a tardar mucho en abrir y, aunque no creo que sea por esto, así se descarta.
+
+**Las animaciones nuevas no se perdieron:** quedan guardadas en el código, **sin usarse** (no afectan al juego): `CoalBossRig.java`, `CoalBossRigData.java`, `CoalBossPose.java` y `CoalCrabBossRigModel.java` (el modelo articulado). Para volver a usarlas hay que cambiar una línea en `CoalCrabBossRenderer.java` (que use `CoalCrabBossRigModel`) y agregar a `CoalCrabBossEntity.java` la muerte de 3 segundos (`tickDeath`); eso lo hago yo cuando quieras retomarlo.
+
+Cosas que quedaron por arreglar de esas animaciones (para cuando se retomen): en reposo las pinzas quedaban **más abiertas** que en tu modelo de Blockbench (tienen que quedar como las hiciste) y la **aparición** no se veía en el juego.
+
+Cambiados: `CoalCrabBossModel.java` (el de antes), `CoalCrabBossEntity.java` (sin la muerte de 3 segundos), `LEEME.md` y `gradle.properties`. Nuevo: `CoalCrabBossRigModel.java` (guardado, sin usar).
+
+## v1.24.0 - (en pausa, ver v1.24.1) Jefe de carbón: modelo con articulaciones y animaciones nuevas
 
 El **Cangrejo Titán de Carbón** ahora usa tu **modelo nuevo dividido en partes** ("cambios del boss carbon"): cada pata tiene **muslo, antepierna y pie** y cada pinza tiene **brazo y mano**, y cada parte gira desde su articulación (el muslo arrastra a la antepierna y al pie, como en un cangrejo de verdad). La forma, la textura y el tamaño (6 bloques de alto) son los de siempre.
 

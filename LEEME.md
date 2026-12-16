@@ -1,4 +1,4 @@
-# Cobinatio v1.24.1 (Forge 1.20.1)
+# Cobinatio v1.25.0 (Forge 1.20.1)
 
 Combina hechizos de Iron's Spells 'n Spellbooks con mobs de otros mods.
 
@@ -460,6 +460,35 @@ Tercera y última entrega de tu PowerPoint.
 El dicriti por ahora solo sirve para esto; después le agregamos más funciones, como dijiste.
 
 Archivos nuevos: la carpeta `dicriti/` (8 archivos de código), 3 texturas, 4 modelos, el estado del bloque, la tabla de botín de la mena, 3 recetas (2 de alto horno y la del pico), la generación en el mundo (3 archivos) y 2 etiquetas de bloques. Cambiados: `MutantRaiseDead.java`, `ModRegistry.java`, `Config.java`, los 3 idiomas, `LEEME.md` y `gradle.properties`.
+
+## v1.25.0 - Corazón de carbón, Lanza de fuego y bloque de dicriti
+
+**Corazón de carbón.** Ahora el **Cangrejo Titán de Carbón suelta su corazón** (siempre, como los de cobre y amatista). Sirve para fabricar la Lanza de fuego.
+
+**Lanza de fuego** (idea tuya). Receta (en la mesa de crafteo, en diagonal):
+
+| | | |
+|---|---|---|
+| | | lingote de dicriti |
+| | corazón de carbón | |
+| vara de blaze | | |
+
+Qué hace:
+1. **Más alcance:** pega desde 2 bloques más lejos que una espada (daño 8, golpe algo lento) y **prende fuego** a lo que golpea (5 segundos).
+2. **Se lanza:** mantené el **clic derecho** (como el tridente) y soltá. Sale en línea recta hasta 28 bloques, le hace **10 de daño** a lo primero que toca, lo **prende fuego** (6 segundos) y **vuelve sola** a tu inventario, igual que el pico de dicriti. Si choca con un bloque, también vuelve. No lastima a vos, a tus mascotas ni a tus aliados.
+3. **Bolas de fuego con la tecla X** (se cambia en Opciones > Controles > Cobinatio): con la lanza en la mano, mantené X y soltá. Si solo la tocás sale **1 bola**; cada 1,25 segundos mantenida suma una más, hasta **5 bolas a los 5 segundos**. Mientras cargás ves arriba cuántas van a salir. Al soltar salen **de a una, una cada 3 ticks**, hacia donde mirás. Cada bola pega 5 y prende fuego (como las del blaze) pero **no incendia los bloques** (para que no te quemes la casa). Después hay que esperar un ratito (2 segundos más medio segundo por bola) para volver a tirar.
+
+La lanza tiene 900 de durabilidad: cada golpe gasta 1, cada lanzamiento que pega gasta 1 y cada bola de fuego gasta 1. Se puede encantar en el yunque (por ejemplo, Irrompibilidad o Reparación).
+
+**Bloque de dicriti.** 9 lingotes de dicriti = 1 bloque (decorativo, hace falta pico de hierro o mejor para picarlo), y el bloque se deshace en 9 lingotes.
+
+Los números (daño, alcance, durabilidad, tiempos) están al principio de `FireSpearItem.java`, `ThrownFireSpearEntity.java` y `SpearFire.java` por si querés que los cambie. **Las texturas del corazón, de la lanza y del bloque las dibujé yo (provisorias):** si querés dibujar las tuyas, pasámelas y las cambio.
+
+**Lo que sigue:** v1.26.0 con el **hacha y la espada de dicriti lanzables**, y v1.27.0 con el **Horno del titán** y la **mejora de la mascota** con el corazón.
+
+Esta versión incluye también los archivos de la v1.24.1 (el jefe de carbón sin las animaciones nuevas), así que **alcanza con subir solo este zip**.
+
+Archivos nuevos: la carpeta `spear/` (11 archivos de código), 3 texturas, 4 modelos, el estado del bloque, la tabla de botín del bloque y 3 recetas. Cambiados: `MutantRaiseDead.java`, `ModItems.java`, `ModRegistry.java`, `ModDicriti.java`, los 3 idiomas, la tabla de botín del jefe de carbón, 2 etiquetas de bloques, `LEEME.md` y `gradle.properties` (más los 3 archivos del jefe de la v1.24.1).
 
 ## v1.24.1 - Animaciones del jefe de carbón en pausa (el jefe vuelve a ser como en v1.23.1)
 

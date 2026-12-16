@@ -36,6 +36,15 @@
           "name": "mutantraisedead:coal_crab_egg_rough"
         }
       ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "mutantraisedead:coal_heart"
+        }
+      ]
     }
   ]
 }

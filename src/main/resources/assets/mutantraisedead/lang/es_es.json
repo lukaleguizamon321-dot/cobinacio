@@ -168,5 +168,17 @@
   "item.mutantraisedead.dungeon_key.tip": "Abre la reja de la arena del jefe. Está escondida en un cofre o barril de la mazmorra.",
   "message.mutantraisedead.gate_locked": "La reja está cerrada. Busca la llave en algún cofre o barril de la mazmorra.",
   "message.mutantraisedead.arena_locked": "La arena es indestructible mientras el jefe siga vivo.",
-  "message.mutantraisedead.arena_unlocked": "El jefe ha caído: las paredes de la arena ya se pueden romper."
+  "message.mutantraisedead.arena_unlocked": "El jefe ha caído: las paredes de la arena ya se pueden romper.",
+  "item.mutantraisedead.coal_heart": "Corazón de carbón",
+  "item.mutantraisedead.coal_heart.tip": "Ponelo en la mesa de crafteo con un lingote de dicriti y una vara de blaze para hacer la Lanza de fuego.",
+  "item.mutantraisedead.fire_spear": "Lanza de fuego",
+  "tooltip.mutantraisedead.fire_spear.1": "Llega más lejos que una espada y prende fuego a lo que golpea.",
+  "tooltip.mutantraisedead.fire_spear.2": "Mantené el clic derecho y soltá para lanzarla: vuelve sola a tu inventario.",
+  "tooltip.mutantraisedead.fire_spear.3": "Mantené %s con la lanza en la mano para cargar bolas de fuego: 1 si la tocás, hasta 5 si la mantenés unos 5 segundos.",
+  "key.mutantraisedead.spear_fire": "Bolas de fuego de la Lanza de fuego",
+  "message.mutantraisedead.spear_charge": "Bolas de fuego: %s",
+  "message.mutantraisedead.spear_charge_max": "Bolas de fuego: %s (¡máximo!)",
+  "message.mutantraisedead.spear_cooldown": "La lanza se está recargando: %s s",
+  "entity.mutantraisedead.thrown_fire_spear": "Lanza de fuego lanzada",
+  "block.mutantraisedead.dicriti_block": "Bloque de dicriti"
 }

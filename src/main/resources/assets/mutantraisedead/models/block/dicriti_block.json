@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mutantraisedead:block/dicriti_block"
+  }
+}

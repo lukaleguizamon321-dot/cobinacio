@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "mutantraisedead:dicriti_ore"
+    "mutantraisedead:dicriti_ore",
+    "mutantraisedead:dicriti_block"
   ]
 }

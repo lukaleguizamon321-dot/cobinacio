@@ -44,6 +44,17 @@ public final class ModDicriti {
     public static final RegistryObject<Item> DICRITI_ORE_ITEM =
             ITEMS.register("dicriti_ore", () -> new BlockItem(DICRITI_ORE.get(), new Item.Properties()));
 
+    /** Bloque de dicriti: 9 lingotes. Decorativo; se vuelve a deshacer en 9 lingotes. */
+    public static final RegistryObject<Block> DICRITI_BLOCK = BLOCKS.register("dicriti_block", () -> new Block(
+            BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_RED)
+                    .requiresCorrectToolForDrops()
+                    .strength(5.0F, 6.0F)
+                    .sound(SoundType.METAL)));
+
+    public static final RegistryObject<Item> DICRITI_BLOCK_ITEM =
+            ITEMS.register("dicriti_block", () -> new BlockItem(DICRITI_BLOCK.get(), new Item.Properties()));
+
     public static final RegistryObject<Item> RAW_DICRITI = ITEMS.register("raw_dicriti", () ->
             new TipItem(new Item.Properties(), "item.mutantraisedead.raw_dicriti.tip"));
 

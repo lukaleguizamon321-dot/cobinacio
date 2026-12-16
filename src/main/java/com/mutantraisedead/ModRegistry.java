@@ -158,6 +158,7 @@ public final class ModRegistry {
                         output.accept(com.mutantraisedead.storage.ModStorage.DOUBLE_STORAGE.get());
                         output.accept(ModItems.COPPER_HEART.get());
                         output.accept(ModItems.BOBINA.get());
+                        output.accept(ModItems.COAL_HEART.get());
                         output.accept(ModItems.AMETHYST_HEART.get());
                         output.accept(com.mutantraisedead.goggles.ModGoggles.GOGGLES.get());
                         output.accept(ModItems.DISC_COPPER_BOSS.get());
@@ -165,6 +166,8 @@ public final class ModRegistry {
                         output.accept(com.mutantraisedead.dicriti.ModDicriti.DICRITI_ORE_ITEM.get());
                         output.accept(com.mutantraisedead.dicriti.ModDicriti.RAW_DICRITI.get());
                         output.accept(com.mutantraisedead.dicriti.ModDicriti.DICRITI_INGOT.get());
+                        output.accept(com.mutantraisedead.dicriti.ModDicriti.DICRITI_BLOCK_ITEM.get());
+                        output.accept(com.mutantraisedead.spear.ModSpear.FIRE_SPEAR.get());
                         output.accept(com.mutantraisedead.dicriti.DicritiPick.withAbility(
                                 new ItemStack(net.minecraft.world.item.Items.DIAMOND_PICKAXE)));
                         output.accept(com.mutantraisedead.dicriti.DicritiPick.withAbility(
